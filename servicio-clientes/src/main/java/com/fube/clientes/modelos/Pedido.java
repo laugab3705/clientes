@@ -21,7 +21,7 @@ public class Pedido {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private long id;
 
-    @Enumerated(EnumType.STRING)
+   // @Enumerated(EnumType.STRING)
     private String estado;
 
     @Column(nullable = false)
